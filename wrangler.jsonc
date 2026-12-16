@@ -2,7 +2,10 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "tokgency",
 	"compatibility_date": "2026-10-01",
-	"routes": [{ "pattern": "tokgency.com", "custom_domain": true }],
+	"routes": [
+		{ "pattern": "tokgency.com", "custom_domain": true },
+		{ "pattern": "www.tokgency.com", "custom_domain": true }
+	],
 	// A static site: Cloudflare serves the prerendered files directly, no Worker code runs.
 	"assets": {
 		"directory": "./dist/client",

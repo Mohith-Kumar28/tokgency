@@ -1,45 +1,29 @@
-import { useId } from "react";
 import { SmartLink } from "@/components/shared/smart-link";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
-export function LogoMark({ className }: { className?: string }) {
-	const gradientId = useId();
+const CYAN_PATH =
+	"M1292 4683 l-952 -3 2 -353 3 -352 477 -3 478 -2 6 -26 c4 -15 23 -36 48 -51 61 -38 86 -64 86 -90 0 -21 -3 -22 -42 -17 -24 3 -55 1 -70 -5 l-28 -11 0 -482 c0 -266 -4 -489 -8 -495 -4 -7 -50 -23 -102 -37 -365 -93 -660 -343 -827 -701 -79 -170 -106 -302 -105 -513 0 -148 21 -287 53 -344 5 -10 9 -25 9 -34 0 -20 113 -255 132 -275 7 -8 30 -39 51 -70 131 -194 408 -401 652 -487 169 -59 249 -72 436 -72 246 0 392 36 637 158 150 75 382 274 469 401 21 31 40 58 43 61 42 38 151 270 185 392 44 161 45 200 38 1191 -6 876 -7 937 -23 937 -37 0 -215 -65 -273 -99 -103 -60 -227 -191 -276 -291 -77 -156 -74 -127 -81 -785 -8 -653 -8 -652 -84 -819 -159 -347 -531 -523 -873 -412 -46 15 -83 30 -83 34 0 4 -13 13 -29 20 -49 21 -167 155 -204 229 -51 102 -62 154 -61 278 1 100 4 118 34 195 43 110 108 208 181 273 63 56 200 137 230 137 11 0 19 4 19 9 0 16 126 36 230 36 100 -1 212 -24 272 -56 34 -18 48 -11 49 24 0 17 0 427 -1 910 l-1 877 26 10 c14 5 29 9 33 9 4 -1 202 -1 440 0 l432 1 -2 353 -3 352 -335 0 c-184 0 -764 -1 -1288 -2z";
 
+const CORAL_PATH =
+	"M1753 4503 l-1213 -3 -1 -273 c0 -149 -1 -299 -1 -332 0 -33 0 -73 1 -88 l1 -29 463 2 c254 1 468 2 475 1 10 -1 12 -121 10 -583 l-3 -582 -45 -9 c-380 -72 -720 -356 -874 -729 -187 -452 -96 -923 264 -1365 142 -174 268 -269 457 -344 586 -233 1267 -7 1641 543 106 157 158 272 209 460 l28 103 3 978 c2 864 1 978 -13 983 -17 7 -173 -36 -248 -68 -174 -75 -332 -266 -384 -464 -16 -63 -18 -122 -18 -634 0 -618 0 -613 -62 -769 -195 -491 -764 -671 -1101 -348 -163 157 -212 460 -112 692 75 174 251 323 443 375 142 39 365 15 490 -51 16 -9 17 37 17 904 l0 915 23 6 c12 3 96 5 187 3 91 -1 292 -1 448 1 l282 2 0 355 0 355 -77 -2 c-43 -2 -624 -4 -1290 -5z";
+
+const CORE_PATH =
+	"M540 4235 l0 -265 380 0 380 0 6 -26 c4 -15 23 -36 48 -51 57 -35 86 -64 86 -84 0 -10 10 -19 25 -23 l25 -6 -2 -582 -3 -582 -45 -9 c-599 -113 -1037 -721 -961 -1335 30 -244 172 -552 343 -747 77 -88 238 -170 448 -229 206 -58 524 -47 733 24 270 93 560 302 694 499 21 31 40 58 43 61 47 43 155 280 189 413 41 158 43 240 34 1089 l-8 808 -55 -26 c-177 -82 -325 -263 -377 -460 -16 -63 -18 -122 -18 -634 0 -618 0 -613 -62 -769 -199 -500 -785 -675 -1116 -332 -35 36 -76 73 -91 81 -50 26 -164 157 -199 227 -51 102 -62 154 -61 278 1 100 4 118 34 195 43 110 108 208 181 273 63 56 200 137 230 137 11 0 19 4 19 9 0 16 126 36 230 36 100 -1 212 -24 272 -56 34 -18 48 -11 49 24 0 17 0 427 -1 910 l-1 877 26 10 c14 5 29 9 33 9 4 -1 202 -1 440 0 l432 1 0 260 0 260 -1190 0 -1190 0 0 -265z";
+
+export function LogoMark({ className }: { className?: string }) {
 	return (
 		<svg
-			viewBox="0 0 48 48"
+			viewBox="0 0 340 480"
 			fill="none"
 			aria-hidden="true"
 			className={className}
 		>
-			<defs>
-				<linearGradient
-					id={gradientId}
-					x1="8"
-					y1="8"
-					x2="32"
-					y2="40"
-					gradientUnits="userSpaceOnUse"
-				>
-					<stop stopColor="var(--logo-cyan-from)" />
-					<stop offset="1" stopColor="var(--logo-cyan-to)" />
-				</linearGradient>
-			</defs>
-			<path
-				d="M10 10 L30 24 L10 38 Z"
-				stroke={`url(#${gradientId})`}
-				strokeWidth="5.5"
-				strokeLinejoin="round"
-				strokeLinecap="round"
-			/>
-			<path
-				d="M26.5 12.5 L39 24 L26.5 35.5"
-				stroke="var(--logo-coral)"
-				strokeWidth="5.5"
-				strokeLinejoin="round"
-				strokeLinecap="round"
-			/>
+			<g transform="translate(0 480) scale(0.1 -0.1)">
+				<path d={CYAN_PATH} fill="var(--logo-cyan)" />
+				<path d={CORAL_PATH} fill="var(--logo-coral)" />
+				<path d={CORE_PATH} fill="var(--logo-core)" />
+			</g>
 		</svg>
 	);
 }
@@ -51,7 +35,7 @@ export function Logo({ className }: { className?: string }) {
 			aria-label={`${siteConfig.name} home`}
 			className={cn("group inline-flex items-center gap-2", className)}
 		>
-			<LogoMark className="h-7 w-7 transition-transform duration-300 group-hover:scale-105" />
+			<LogoMark className="h-7 w-auto transition-transform duration-300 group-hover:scale-105" />
 			<span className="text-[1.15rem] font-extrabold tracking-tight text-ink">
 				{siteConfig.name}
 			</span>

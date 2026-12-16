@@ -29,9 +29,9 @@
 	--on-primary: #0f0f0f;
 
 	/* Logo mark */
-	--logo-cyan-from: #31d5f2;
-	--logo-cyan-to: #00b7d2;
-	--logo-coral: #e92f5b;
+	--logo-cyan: #03f1e5;
+	--logo-coral: #f90461;
+	--logo-core: #f8f6f1;
 
 	/* Type families (set by the font imports in globals.css) */
 	--font-geist: "Geist Variable";
